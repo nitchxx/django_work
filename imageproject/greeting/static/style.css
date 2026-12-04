@@ -1,0 +1,20 @@
+.image-section{
+    margin: auto;
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+a{
+    margin-left: 650px;
+    margin-bottom: 150px;
+}
+
+button{
+    display: block;
+    margin: auto;
+}
+button:hover{
+    padding: 20px 80px;
+    background-color: rgb(120, 120, 151);
+}

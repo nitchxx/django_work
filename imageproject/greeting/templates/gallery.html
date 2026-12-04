@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>My Image Gallery</h1>
+
+    <div class="image-section">
+        <img src="{% static 'image1.jpg' %}" alt="ball" width="200px">
+        <p>Football</p>
+    </div>
+    
+    <div class="image-section">
+        <img src="{% static 'image2.webp' %}" alt="ball" width="200px">
+        <p>volleyball</p>
+    </div>
+
+    
+    <div class="image-section">
+        <img src="{% static 'image3.webp' %}" alt="ball" width="200px">
+        <p>cricketball</p>
+    </div>
+
+    <a href="{% url 'contact' %}">contact</a>
+</body>
+</html>
