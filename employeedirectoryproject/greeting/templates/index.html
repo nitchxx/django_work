@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Employee details</h3>
+     {% for obj in my_objects %}
+    <ul>
+        <li>name : {{obj.name}}</li>
+        <li>job-title : {{obj.job_title}}</li>
+        <li>salary : {{obj.salary}}</li>
+    {% if obj.full_time is True %}
+    <p style="color: green;">Full-Time</p>
+    {% else %}
+    <p style="color: red;">Part-time</p>
+    {% endif %}
+    </ul>
+    {% empty %}
+        <p>No employees available.</p>
+    {% endfor %}
+
+</body>
+</html>
