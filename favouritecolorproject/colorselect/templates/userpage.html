@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 style="vertical-align: auto; text-align: center;">Hello {{ username }}, your favorite color is {{ favouritecolor }}!</h3>
+    <table>
+    {% for x,y in formData.items %}
+     <tr>
+         <td>{{ x }}</td>
+         <td>:</td>
+         <td>{{ y }}</td>
+     </tr>
+    {% endfor %}
+    </table>
+</body>
+</html>
