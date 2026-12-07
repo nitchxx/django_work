@@ -8,5 +8,15 @@
 <body style="text-align: center;">
     <h3>Welcome {{ username }} </h3>
     <p>Thank you,{{ username }} ! We truly appreciate your visit and hope to see you again soon.</p>
+
+    <table>
+    {% for x,y in formData.items %}
+     <tr>
+         <td>{{ x }}</td>
+         <td>:</td>
+         <td>{{ y }}</td>
+     </tr>
+    {% endfor %}
+    </table>
 </body>
 </html>
