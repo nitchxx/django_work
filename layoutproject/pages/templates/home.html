@@ -1,0 +1,46 @@
+
+{% extends 'layout/structure.html'%}
+{% block 'content' %}
+<div style="
+    text-align: center;
+    padding: 50px 25px;
+    background-color: #f1f8f3;
+    border-radius: 12px;
+">
+
+    <h1 style="
+        color: #388e3c;
+        font-size: 36px;
+        margin-bottom: 20px;
+    ">
+        Welcome to BloomSpace!
+    </h1>
+
+    <p style="
+        color: #546e57;
+        font-size: 17px;
+        line-height: 1.8;
+        max-width: 700px;
+        margin: 0 auto 30px;
+    ">
+        Discover a refreshing space filled with creativity, inspiration, and new possibilities.
+        BloomSpace is where ideas grow, creativity flourishes, and every new beginning brings
+        something beautiful. Explore, create, and let your imagination bloom!
+    </p>
+
+    <a href="{% url 'about' %}" style="
+        display: inline-block;
+        background-color: #66bb6a;
+        color: white;
+        text-decoration: none;
+        padding: 13px 30px;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(76, 175, 80, 0.2);
+    ">
+        Explore More →
+    </a>
+
+</div>
+{% endblock %}

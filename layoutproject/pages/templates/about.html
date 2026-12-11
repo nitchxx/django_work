@@ -1,0 +1,48 @@
+
+{% extends 'layout/structure.html'%}
+{% block 'content' %}
+<div style="
+    text-align: center;
+    padding: 50px 25px;
+    background-color: #f1f8f3;
+    border-radius: 12px;
+">
+
+    <h1 style="
+        color: #388e3c;
+        font-size: 36px;
+        margin-bottom: 20px;
+    ">
+        About us!
+    </h1>
+
+    <p style="
+        color: #546e57;
+        font-size: 17px;
+        line-height: 1.8;
+        max-width: 700px;
+        margin: 0 auto 30px;
+    ">
+        BloomSpace is a creative and welcoming space designed to inspire imagination,
+         encourage new ideas, and celebrate creativity. Our goal is to provide a refreshing
+          environment where everyone can explore their interests, discover new possibilities,
+           and turn their ideas into something meaningful. We believe every great idea starts with a little inspiration,
+            and BloomSpace is here to help those ideas grow and bloom.
+    </p>
+
+    <a href="{% url 'home' %}" style="
+        display: inline-block;
+        background-color: #66bb6a;
+        color: white;
+        text-decoration: none;
+        padding: 13px 30px;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(76, 175, 80, 0.2);
+    ">
+        Home →
+    </a>
+
+</div>
+{% endblock %}
