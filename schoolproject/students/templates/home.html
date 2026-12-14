@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC School</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <h2 class="text-center text-primary mb-4">ABC School</h2>
+
+    <div class="card shadow p-4">
+        <h4 class="mb-4">Student List</h4>
+
+        {% for student in students %}
+        <div class="d-flex justify-content-between align-items-center border-bottom p-3">
+
+            <h5>{{ student }}</h5>
+
+            <a href="{% url 'result' student %}" class="btn btn-primary">
+                View Result
+            </a>
+
+        </div>
+        {% endfor %}
+
+    </div>
+</div>
+
+</body>
+</html>
