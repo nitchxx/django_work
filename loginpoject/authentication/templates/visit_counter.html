@@ -1,0 +1,153 @@
+
+{% extends 'layout/app-layout.html' %}
+
+{% block 'content' %}
+
+<style>
+    .counter-wrapper {
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 15px;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .counter-card {
+        width: 100%;
+        max-width: 480px;
+        padding: 45px 35px;
+        text-align: center;
+        background: #ffffff;
+        border: 1px solid #f0eaf8;
+        border-radius: 24px;
+        box-shadow: 0 15px 50px rgba(65, 40, 100, 0.10);
+        transition: 0.3s ease;
+    }
+
+    .counter-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 55px rgba(65, 40, 100, 0.14);
+    }
+
+    .counter-icon {
+        width: 75px;
+        height: 75px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 22px;
+        border-radius: 22px;
+        font-size: 30px;
+        color: white;
+        background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+        animation: floatIcon 3s ease-in-out infinite;
+    }
+
+    @keyframes floatIcon {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-7px);
+        }
+    }
+
+    .counter-card h2 {
+        font-size: 23px;
+        font-weight: 700;
+        color: #29243d;
+        margin-bottom: 10px;
+    }
+
+    .counter-description {
+        font-size: 13px;
+        color: #9992a9;
+        margin-bottom: 30px;
+    }
+
+    .counter-number {
+        display: inline-block;
+        min-width: 150px;
+        padding: 20px 30px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, #f5edff, #fff0f5);
+        margin-bottom: 20px;
+    }
+
+    .counter-number h1 {
+        font-size: 48px;
+        font-weight: 700;
+        line-height: 1.2;
+        background: linear-gradient(110deg, #833ab4, #c13584, #fd1d1d);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .counter-label {
+        font-size: 12px;
+        font-weight: 600;
+        color: #8b829d;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    .counter-footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 18px;
+        color: #9992a9;
+        font-size: 12px;
+    }
+
+    .counter-footer i {
+        color: #a044b8;
+    }
+
+    @media (max-width: 480px) {
+        .counter-card {
+            padding: 35px 22px;
+        }
+
+        .counter-card h2 {
+            font-size: 20px;
+        }
+
+        .counter-number h1 {
+            font-size: 40px;
+        }
+    }
+</style>
+
+<div class="counter-wrapper">
+
+    <div class="counter-card">
+
+        <div class="counter-icon">
+            <i class="fa-solid fa-chart-line"></i>
+        </div>
+
+        <h2>Page Visit Analytics</h2>
+
+        <p class="counter-description">
+            Track how many times this page has been visited.
+        </p>
+
+        <div class="counter-number">
+            <h1>{{ count }}</h1>
+            <span class="counter-label">Total Visits</span>
+        </div>
+
+        <div class="counter-footer">
+            <i class="fa-solid fa-chart-simple"></i>
+            <span>Your page activity at a glance</span>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
