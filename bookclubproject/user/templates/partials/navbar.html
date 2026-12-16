@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f7f6fc;
+        }
+
+        /* Navbar */
+        .modern-navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 35px;
+            margin: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(15px);
+            border: 1px solid #eeeeF4;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(30, 30, 60, 0.07);
+        }
+
+        /* Brand */
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 19px;
+            font-weight: 700;
+            color: #26233d;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            color: white;
+            background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+        }
+
+        /* Navigation links */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 11px 18px;
+            border-radius: 11px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            color: #55516d;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: #f5edff;
+            color: #833ab4;
+            transform: translateY(-2px);
+        }
+
+        /* Logout */
+        .logout-link {
+            color: #e04b62;
+            background: #fff1f3;
+        }
+
+        .signin-link{
+            color: #04dc00;
+            background: #fff1f3;
+        }
+
+        .signin-link:hover{
+            color: #fff1f3 ;
+            background: #04dc00;
+        }
+
+        .logout-link:hover {
+            background: #e04b62;
+            color: white;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 576px) {
+            .modern-navbar {
+                padding: 12px;
+                margin: 10px;
+            }
+
+            .nav-brand {
+                font-size: 14px;
+            }
+
+            .nav-links {
+                gap: 3px;
+            }
+
+            .nav-link {
+                padding: 9px;
+                font-size: 11px;
+                gap: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="modern-navbar">
+
+        <div class="nav-brand">
+            <span class="brand-icon">
+                <i class="fa-solid fa-layer-group"></i>
+            </span>
+            <span>Dashboard</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="{% url 'signup' %}" class="nav-link signin-link">
+                <span>signup</span>
+            </a>
+
+            <a href="{% url 'page_visit' %}" class="nav-link">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Page Counter</span>
+            </a>
+
+            <a href="{% url 'logout' %}" class="nav-link logout-link">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</body>
+</html>
